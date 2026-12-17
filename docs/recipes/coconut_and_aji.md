@@ -44,3 +44,5 @@ tags:
 Ají amarillo can be found in Peruvian and Mexican grocery stores, as well as online. Adjust the amount of chili paste in this dish based on your taste, keeping in mind that the heat will mellow out after cooking. If you cannot find ají amarillo, any other chili paste will also work well.
 
 ## Comments
+
+- 2026-12-12: made this without chicken, ~1.4kg of sweet potato (in .5-inch cubes) and firm tofu, adding 1 cup chicken broth and cooking everything in shmaltz. was delicious!
